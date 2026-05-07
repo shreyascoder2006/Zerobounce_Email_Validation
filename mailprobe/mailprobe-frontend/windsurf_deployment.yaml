@@ -1,0 +1,4 @@
+project_id: mailprobe-frontend
+framework: react
+build_command: npm run build
+deploy_dir: dist

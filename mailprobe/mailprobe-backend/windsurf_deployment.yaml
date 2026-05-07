@@ -1,0 +1,4 @@
+project_id: mailprobe-backend
+framework: nodejs
+build_command: npm install
+deploy_dir: .
